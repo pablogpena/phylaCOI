@@ -1,6 +1,6 @@
 # phylaCOI
 
-This repository accompanies the paper entitled _Widespread decoupling between abundance and genetic diversity, and strong local genetic structuring in marine unicellular eukaryotes_(https://doi.org/10.64898/2026.07.16.738895). It contains the code and documentation used to process COI metabarcoding sequences, assign taxonomy, estimate sequence abundance, generate OTUs, compute OTU-level metrics, and perform downstream metric and haplotype-clustering analyses.
+This repository accompanies the paper entitled _Widespread decoupling between abundance and genetic diversity, and strong local genetic structuring in marine unicellular eukaryotes_ (https://doi.org/10.64898/2026.07.16.738895). It contains the code and documentation used to process COI metabarcoding sequences, assign taxonomy, estimate sequence abundance, generate OTUs, compute OTU-level metrics, and perform downstream metric and haplotype-clustering analyses.
 
 The repository is provided to make the analyses presented in the paper reproducible and to enable similar analyses using compatible data. Each pipeline step has its own README with detailed inputs, arguments, outputs, and requirements. This global README summarizes the complete analysis pipeline and the commands needed to run it from the repository.
 
